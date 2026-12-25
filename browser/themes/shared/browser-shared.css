@@ -1806,3 +1806,9 @@ popupnotificationcontent {
 .tab-background[selected]{background:var(--pearl)!important;border-radius:12px!important}
 #TabsToolbar{display:none!important}
 #nav-bar{background:var(--pearl-bg)!important;box-shadow:none!important}
+
+/* Pearl: everything in sidebar, top bar disabled */
+#nav-bar{position:fixed!important;left:0;top:0;width:248px;z-index:10;flex-wrap:wrap!important}
+#urlbar-container{order:99;flex-basis:100%!important}
+#sidebar-main,#sidebar-box{padding-top:92px!important}
+#PersonalToolbar,#TabsToolbar{display:none!important}
