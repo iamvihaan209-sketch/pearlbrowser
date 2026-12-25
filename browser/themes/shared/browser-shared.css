@@ -1797,3 +1797,12 @@ popupnotificationcontent {
 #bookmarksToolbarFolderMenu {
   --menuitem-icon: url("chrome://browser/skin/places/bookmarksToolbar.svg");
 }
+
+/* Pearl Arc sidebar - actual browser chrome resource */
+:root{--pearl:#7c5cff;--pearl-bg:#17122e;--pearl-panel:#241b4d}
+#sidebar-main,#sidebar-box,#sidebar-container{background:linear-gradient(180deg,var(--pearl-panel),var(--pearl-bg))!important;color:#fff!important}
+#urlbar{border-radius:12px!important}
+#urlbar-background{border:2px solid var(--pearl)!important;border-radius:12px!important;background:rgba(255,255,255,.08)!important}
+.tab-background[selected]{background:var(--pearl)!important;border-radius:12px!important}
+#TabsToolbar{display:none!important}
+#nav-bar{background:var(--pearl-bg)!important;box-shadow:none!important}
