@@ -13,3 +13,5 @@ impl eframe::App for Pearl{
  }
 }
 fn main()->eframe::Result{eframe::run_native("Pearl",Default::default(),Box::new(|_|Ok(Box::<Pearl>::default())))}
+
+// Spaces + command bar (Cmd+T) next in sidebar
