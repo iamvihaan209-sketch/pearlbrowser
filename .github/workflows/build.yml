@@ -1,0 +1,20 @@
+name: Build Pearl
+on: workflow_dispatch
+jobs:
+  build:
+    strategy: {matrix: {os: [ubuntu-latest, macos-latest]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - name: Free disk
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc || true
+          ls /Applications | grep Xcode || true
+      - name: Bootstrap
+        run: ./mach --no-interactive bootstrap --application-choice browser
+      - run: cp pearl/mozconfig .mozconfig && ./mach build && ./mach package
+      - uses: actions/upload-artifact@v4
+        with: {name: pearl-${{ matrix.os }}, path: obj-*/dist/*}
