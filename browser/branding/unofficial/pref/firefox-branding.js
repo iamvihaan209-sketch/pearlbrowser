@@ -30,3 +30,14 @@ pref("app.update.badgeWaitTime", 0);
 // Number of usages of the web console.
 // If this is less than 5, then pasting code into the web console is disabled
 pref("devtools.selfxss.count", 5);
+
+// Pearl Arc defaults: everything in sidebar
+pref("sidebar.verticalTabs", true);
+pref("sidebar.revamp", true);
+pref("sidebar.visibility", "always-show");
+pref("browser.tabs.inTitlebar", 0);
+pref("browser.toolbars.bookmarks.visibility", "never");
+pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
+pref("datareporting.healthreport.uploadEnabled", false);
+pref("toolkit.telemetry.enabled", false);
+pref("browser.newtabpage.enabled", true);
