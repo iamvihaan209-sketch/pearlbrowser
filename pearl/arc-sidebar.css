@@ -1,0 +1,6 @@
+/* Pearl Arc sidebar - applied via userChrome / browser chrome */
+:root{--pearl:#7c5cff;--pearl-bg:#17122e}
+#sidebar-main,#sidebar-box,#vertical-tabs{background:linear-gradient(180deg,#241b4d,var(--pearl-bg))!important;color:#fff!important}
+#urlbar{border-radius:12px!important;border:2px solid var(--pearl)!important}
+.tab-background[selected]{background:var(--pearl)!important;border-radius:12px!important}
+#TabsToolbar{display:none!important}
